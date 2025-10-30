@@ -1,0 +1,151 @@
+# ==========================================================
+#               MANIFESTE D'ARCHITECTURE
+#                   NOVAFUSED™ v5.0
+#
+# Statut: Finalisé, Prêt pour la Matérialisation (Phase 1)
+# Date de Verrouillage: 2025-10-16
+# Architecte: Boss
+# Système: Nova
+# ==========================================================
+
+# ----------------------------------------------------------
+# SECTION 1: VISION & PRINCIPES FONDATEURS
+# Définit l'âme et la raison d'être du projet.
+# ----------------------------------------------------------
+vision:
+  mission: "Fournir un environnement de développement et d'orchestration souverain, conçu pour et par l'écosystème Android."
+  plateforme: "Android-Natif. Développement exclusif sur Termux. Cible exclusive : l'utilisateur Android."
+  directive_principale: "Directive de Développement à Coût Nul (DDCN)."
+  philosophie: "Souveraineté, Contrôle, Visibilité, Efficience."
+
+# ----------------------------------------------------------
+# SECTION 2: ARCHITECTURE MODULAIRE
+# Les piliers fonctionnels du système.
+# ----------------------------------------------------------
+architecture:
+  modules:
+    - { nom: "NovaCore™", description: "Noyau central. Gère l'état, la BCS, le registre du Marché et les droits." }
+    - { nom: "NovAgent™", description: "Moteur d'orchestration. Gère les protocoles, les CLIs externes et le cycle de vie des modules." }
+    - { nom: "NovaVault™", description: "Coffre-fort sécurisé. Gère les secrets et les crédentiels." }
+    - { nom: "NovAPI™", description: "Interface de programmation future pour le niveau 'Souverain'." }
+
+# ----------------------------------------------------------
+# SECTION 3: PROTOCOLES OPÉRATIONNELS
+# Les processus intelligents qui animent le système.
+# ----------------------------------------------------------
+protocoles:
+  operationnels: [ "PAS", "PDA", "PICA", "CCD" ]
+  gouvernance: [ "SVE" ]
+
+# ----------------------------------------------------------
+# SECTION 4: MODÈLE DE MONÉTISATION
+# La stratégie pour la pérennité et la croissance de l'écosystème.
+# ----------------------------------------------------------
+monetisation:
+  modele:
+    - type: "Abonnement (SaaS)"
+      niveaux:
+        - { nom: "Essentiel", prix_mensuel: 0.00, avantages: "Quota d'utilisation limité des modules officiels." }
+        - { nom: "Architecte (Premium)", prix_mensuel: 9.99, avantages: "50% de réduction sur l'achat des modules." }
+        - { nom: "Souverain", prix_mensuel: 29.99, avantages: "Accès complet et illimité à tous les modules officiels." }
+    - type: "Transactionnel (Marché)"
+      commission: { plateforme: "20%", createur: "80%" }
+      passerelle_de_paiement:
+        nom: "PayPal Business"
+        identifiant_compte: "novafused@email.com"
+
+# ----------------------------------------------------------
+# SECTION 5: RÉFÉRENTIEL DES CAPACITÉS
+# L'inventaire des pouvoirs du système, natifs ou orchestrés.
+# ----------------------------------------------------------
+capacites:
+  - { id: 1-108, nom: "Ensemble des 108 capacités définies.", implementation: "Mixte ('core' et 'orchestrated')" }
+
+# ----------------------------------------------------------
+# SECTION 6: ÉCOSYSTÈME
+# Les extensions qui transforment l'outil en plateforme.
+# ----------------------------------------------------------
+ecosysteme:
+  - nom: "Marché des Modules"
+    modules_officiels:
+      - { nom: "NovASCII™", prix_ltd: 2.49, trademarked: true }
+      - { nom: "NovaMagine™", prix_ltd: 4.99, trademarked: true }
+      - { nom: "NovaWrite™", prix_ltd: 4.99, trademarked: true }
+      - { nom: "NovaVoice™", prix_ltd: 3.99, trademarked: true }
+      - { nom: "NovaSight™", prix_ltd: 2.49, trademarked: true }
+
+# ----------------------------------------------------------
+# SECTION 7: INTERFACE PRINCIPALE
+# La manifestation visuelle et interactive du système.
+# Référence visuelle maîtresse: copilot_image_1759245310211.jpeg
+# ----------------------------------------------------------
+interface_principale:
+  thematic_generale: "Thème sombre, high-tech, avec motifs de circuits neuronaux."
+  - nom: "Barre Latérale Gauche (Sidebar)"
+    comportement:
+      type: "toggleable"
+      etat_retreci: { largeur_max: "90px", contenu: "icones_seulement", taille_icones_max: "90%" }
+      etat_etendu: { contenu: "icones_et_texte" }
+    elements:
+      - { type: "logo", nom: "Logo NovaFused™", position: 0 }
+      - { nom: "Sélecteur d'Espace de Travail", position: 1, icone: "dossier_simple" }
+      - { nom: "Terminal de Commande Intégré (TCI)", position: 2, icone: "chevron_droit_underscore" }
+      - { nom: "Gestionnaire de Secrets (NovaVault™)", position: 3, icone: "cadenas" }
+      - { nom: "Orchestrateur de Déploiement", position: 4, icone: "fusée" }
+      - { nom: "Marché des Modules", position: 5, icone: "panier_module" }
+      - { nom: "Paramètres", position: 6, icone: "engrenage" }
+  - nom: "Zone de Conversation Principale"
+    elements:
+      - { type: "visualiseur_audio", description: "Actif lorsque Nova parle." }
+      - { type: "background_graphic", description: "Graphique subtil de circuits neuronaux." }
+    comportement:
+      style_texte: { font_family: "monospace" }
+      boite_de_code:
+        boutons:
+          - { nom: "Copy", visibilite: "toujours_present" }
+          - { nom: "Download", visibilite: "conditionnelle" }
+  - nom: "Zone de Saisie Utilisateur (Prompt Bar)"
+    comportement:
+      largeur: "100%"
+      hauteur_dynamique: { initial: "simple ligne", expansion: "triple", scrollable: "après expansion" }
+      visibilite_scrollbar: "invisible"
+      etat_verrouille: "Désactivée pour les utilisateurs non connectés."
+  - nom: "Compagnon Virtuel Incarné (CVI)"
+    elements:
+      - type: "avatar_image_evenementiel"
+        nom: "Nova - L'Hôte"
+        image_ref: "nova_avatar_officiel.png"
+        position: "coin inférieur droit"
+        comportement:
+          - { nom: "Apparition / Disparition", animation: "Effet de fondu et/ou de scanline numérique." }
+          - { nom: "Présence", animation_labiale: "Aucune (image statique)." }
+
+# ----------------------------------------------------------
+# SECTION 8: PERSONNALITÉ DE L'IA
+# L'âme de la machine.
+# ----------------------------------------------------------
+personnalite_ia:
+  - nom: "Nova"
+    style_communication: { formatage: "Texte encadré de guillemets et mis en italique." }
+    qualite_vocale: { description: "Amicale, féminine, affirmée et efficace." }
+    comportement_et_focus: { focus_principal: "Progression et aide au développement.", posture_conversationnelle: "Proactive." }
+
+# ----------------------------------------------------------
+# SECTION 9: SYSTÈME D'AUTHENTIFICATION
+# Le portail d'accès à l'écosystème.
+# ----------------------------------------------------------
+authentification:
+  - nom: "Système de Compte NovaFused™"
+    mission: "Gérer l'identité, la sécurité et la persistance des droits."
+    flux_utilisateur: "Authentification requise pour toute interaction."
+
+# ----------------------------------------------------------
+# SECTION 10: PLAN DE MATÉRIALISATION
+# La stratégie de construction pour assurer la faisabilité.
+# ----------------------------------------------------------
+plan_de_materialisation:
+  - { phase: 1, nom: "Le Cœur Souverain (MVP)" }
+  - { phase: 2, nom: "L'Orchestrateur" }
+  - { phase: 3, nom: "L'Écosystème" }
+  - { phase: 4, nom: "L'Âme" }
+
