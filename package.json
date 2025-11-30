@@ -1,0 +1,25 @@
+{
+  "name": "novafused",
+  "version": "1.0.0",
+  "description": "<div align=\"center\">   <img src=\"path/to/your/logo-1000059055.png\" alt=\"NovaFused™ Logo\" width=\"120px\"/>   <h1 align=\"center\">NovaFused™</h1>   <p align=\"center\">     Un environnement de développement et d'orchestration souverain, conçu pour et par l'écosystème Android.   </p>   <p align=\"center\">     <img src=\"https://img.shields.io/badge/status-in%20development-blue.svg\" alt=\"Status\" />     <img src=\"https://img.shields.io/badge/version-0.1.0%20(Aethelred)-informational.svg\" alt=\"Version\" />     <img src=\"https://img.shields.io/badge/license-Proprietary-red.svg\" alt=\"License\" />   </p> </div>",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/novafused-dev/nf-git.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/novafused-dev/nf-git/issues"
+  },
+  "homepage": "https://github.com/novafused-dev/nf-git#readme",
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
